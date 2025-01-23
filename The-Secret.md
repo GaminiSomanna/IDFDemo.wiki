@@ -1,0 +1,4 @@
+The Secret is a self-help book written by Rhonda Byrne that focuses on the concept of the Law of Attraction. It suggests that thinking positively and visualizing your desires can attract success, happiness, and wealth into your life.
+![](https://th.bing.com/th/id/R.6c89d949aeb72613fecfd19939570a20?rik=d%2fq4pPr2J4kPaA&riu=http%3a%2f%2f4.bp.blogspot.com%2f-N0Kq8vOoN6s%2fUFpOSarmhcI%2fAAAAAAAAABk%2ffSi---puLeE%2fs1600%2fthe-secret-logo.jpg&ehk=OAEPT%2fP0CUFLDhH%2boicAsFTaxhyu8rFKcV1pYFdg7Qc%3d&risl=&pid=ImgRaw&r=0)
+
+To access the entire book [The Secret](https://drive.google.com/file/d/0B6fh5pW_kEHKOTZlMGI1ZTctMmM4OS00Mjk2LWJmNDMtM2UxOGJiN2E3NjU0/view?resourcekey=0-DqaKPdsLB5CdkP2GXRP3bQ)
